@@ -107,9 +107,6 @@ Run the same checks used by GitHub Actions:
 dart format --output=none --set-exit-if-changed .
 flutter analyze
 flutter test
-flutter test test/widgets/task_load_feedback_test.dart
-flutter test test/views/task_card_widget_test.dart
-flutter test test/views/profile_view_test.dart
 npm ci --prefix firebase-tests
 npm --prefix firebase-tests run test:rules
 flutter build apk --debug
